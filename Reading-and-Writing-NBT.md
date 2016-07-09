@@ -11,8 +11,9 @@ try (NBTInputStream in = new NBTInputStream(new FileInputStream(new File("myNbtF
 ## Writing NBT (NBTOutputStream)
 ```java
 try (NBTOutputStream out = new NBTOutputStream(new FileOutputStream("myNbtFile.nbt"))) {
-	StringTag exampleTag = new StringTag("foo", "bar");
-	out.writeTag(exampleTag);
+	CompoundTag compoundTag = new CompoundTag();
+	compoundTag.set("foo", new StringTag("foo", "bar"));
+	out.writeTag(compoundTag);
 } catch (Exception e) {
 	e.printStackTrace();
 }

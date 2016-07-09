@@ -1,5 +1,3 @@
-# NBT Annotations
-
 This library includes annotations to easily assign NBT data to fields and methods.  
 
 ## NBTHandler
